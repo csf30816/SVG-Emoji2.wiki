@@ -15,8 +15,8 @@ If you need any assistance just ask in the issues.
 1. Slightly Smiling Face<br>`:)`, `:slight_smile:`
 2. Smiling Face<br>`:smile:`
 3. Grinning Face<br>`:grinning:`, `:D`
-4. Slightly Frowning Face<br>`:frowning2:`,`:(`
+4. Slightly Frowning Face<br>`:frowning2:`, `:(`
 5. Frowning with Open Mouth<br>`:frowning:`
-6. Open Mouth<br>`:open_mouth:`,`:O`
+6. Open Mouth<br>`:open_mouth:`, `:O`
 7. No Mouth<br>`:no_mouth:`
-8. Stuck out Tongue<br>`:stuck_out_tongue:`,`:P`
+8. Stuck out Tongue<br>`:stuck_out_tongue:`, `:P`
