@@ -21,3 +21,6 @@ If you need any assistance just ask in the issues.
 7. No Mouth<br>`:no_mouth:`
 8. Stuck out Tongue<br>`:stuck_out_tongue:`, `:P`
 9. Neutral Face<br>`:neutral:`, `:|`
+10. Angry Face<br>`:angry:`
+11. Raging Face<br>`:raging:`, `:rage:`
+12. Winking Face<br>`:wink:`, `;)`
