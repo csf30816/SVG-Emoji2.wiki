@@ -3,7 +3,14 @@ You can use SVG Emoji2 now! You just need to make sure to use a stable release. 
 Now to talk about how to use SVG Emoji2 Stable. Like the last SVG Emoji all you have to do is link to a JS Script. Unlike the old SVG Emoji, the new version does not require any jQuery (You only have to link to one file!). In the stable version you <b>have</b> to put the Script at the bottom of your HTML page. So here is the HTML code:
 
     ...
-            <script src="https://csf30816.github.io/SVG-Emoji2/src/stable/emojify.min.js"></script>
+            <script src="https://rawgit.com/csf30816/SVG-Emoji2/master/src/stable/emojify.min.js"></script>
+        </body>
+    </html>
+
+But if you do not mind a couple bugs or glitches and want a better system try using this code at the bottom of your page:
+
+    ...
+            <script src="https://rawgit.com/csf30816/SVG-Emoji2/master/src/popup-test.js"></script>
         </body>
     </html>
 
